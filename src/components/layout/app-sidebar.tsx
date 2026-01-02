@@ -47,16 +47,16 @@ export function AppSidebar() {
         <SidebarMenu>
           {menuItems.map((item) => (
             <SidebarMenuItem key={item.href}>
-              <Link href={item.href} legacyBehavior passHref>
-                <SidebarMenuButton
-                  as="a"
-                  isActive={pathname === item.href}
-                  tooltip={item.label}
-                >
+              <SidebarMenuButton
+                asChild
+                isActive={pathname === item.href}
+                tooltip={item.label}
+              >
+                <Link href={item.href}>
                   <item.icon />
                   <span>{item.label}</span>
-                </SidebarMenuButton>
-              </Link>
+                </Link>
+              </SidebarMenuButton>
             </SidebarMenuItem>
           ))}
         </SidebarMenu>
@@ -65,15 +65,15 @@ export function AppSidebar() {
         <Separator className="my-2" />
         <SidebarMenu>
            <SidebarMenuItem>
-              <Link href="#" legacyBehavior passHref>
-                <SidebarMenuButton
-                  as="a"
-                  tooltip="Settings"
-                >
+              <SidebarMenuButton
+                asChild
+                tooltip="Settings"
+              >
+                <Link href="#">
                   <Settings />
                   <span>Settings</span>
-                </SidebarMenuButton>
-              </Link>
+                </Link>
+              </SidebarMenuButton>
             </SidebarMenuItem>
         </SidebarMenu>
       </SidebarFooter>
