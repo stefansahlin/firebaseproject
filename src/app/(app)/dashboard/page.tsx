@@ -8,15 +8,9 @@ import {
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ArrowRight, Bot, Plug, BarChart3, MessageSquare } from "lucide-react";
+import { ArrowRight, Plug, BarChart3, MessageSquare } from "lucide-react";
 
 const featureCards = [
-    {
-        icon: <Bot className="h-8 w-8 text-primary" />,
-        title: "AI Module Generator",
-        description: "Generate dynamic React components from a text prompt.",
-        link: "/generator"
-    },
     {
         icon: <Plug className="h-8 w-8 text-primary" />,
         title: "API Integrations",
@@ -44,7 +38,7 @@ export default function DashboardPage() {
         title="Welcome to Project Forge"
         description="Your versatile platform for testing integrations and AI projects. Get started by exploring the features below."
       />
-      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {featureCards.map(feature => (
             <Card key={feature.title} className="flex flex-col">
                 <CardHeader>

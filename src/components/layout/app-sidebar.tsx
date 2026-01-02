@@ -14,7 +14,6 @@ import {
 import { ProjectForgeLogo } from "@/components/icons";
 import {
   LayoutDashboard,
-  Bot,
   Plug,
   MessageSquare,
   BarChart3,
@@ -24,7 +23,6 @@ import { Separator } from "@/components/ui/separator";
 
 const menuItems = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/generator", label: "Generator", icon: Bot },
   { href: "/integrations", label: "Integrations", icon: Plug },
   { href: "/chat", label: "Chat", icon: MessageSquare },
   { href: "/analytics", label: "Analytics", icon: BarChart3 },
